@@ -4,6 +4,7 @@
     * DOB (to infer the age)
     * Gender
     * Email
+    * Dropdown asking for favorite unit (imperial / metric)
   * Tracked customer information (can be modeled as a `[Measurement/Evaluation]` object)
     * Weight
     * Height
@@ -16,10 +17,10 @@
 
 ### Flow
 - Create a new user
+  - Units swap (metric/imperial)
 - List of users
 - Create an evaluation (protocol) for a specific user
 - **Save the data somewhere :eyes:**
-- Units swap (metric/imperial)
 
 
 ---
