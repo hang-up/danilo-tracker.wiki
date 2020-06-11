@@ -19,6 +19,7 @@
 - List of users
 - Create an evaluation (protocol) for a specific user
 - **Save the data somewhere :eyes:**
+- Units swap (metric/imperial)
 
 
 ---
